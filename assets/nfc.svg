@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="126" viewBox="0 0 520 126">
+  <title>NFC Payment — Mobile</title>
+  <rect width="520" height="126" rx="16" fill="#162e3d"/>
+  <circle cx="442" cy="91" r="85" fill="#23505b"/>
+  <circle cx="442" cy="68" r="48" fill="#93ead6"/>
+  <g transform="rotate(-12 442 68)">
+    <rect x="409" y="46" width="66" height="44" rx="7" fill="#162e3d"/>
+    <path d="M419 78h12m11-16q4 6 0 12m7-16q7 10 0 20m7-24q10 14 0 28" stroke="#93ead6" stroke-width="4" fill="none" stroke-linecap="round"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold">
+    <text x="27" y="45" font-size="16" letter-spacing="3" fill="#93ead6">04 / MOBILE</text>
+    <text x="25" y="92" font-size="38" fill="#fff9f3">NFC Payment</text>
+  </g>
+</svg>

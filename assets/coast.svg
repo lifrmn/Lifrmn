@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-labelledby="title">
+  <title id="title">Alief Ryanto Rahman — Android and web developer</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#252052"/>
+      <stop offset=".39" stop-color="#9859ab"/>
+      <stop offset=".67" stop-color="#ff9289"/>
+      <stop offset=".8" stop-color="#ffce97"/>
+    </linearGradient>
+    <linearGradient id="sea" x2="0" y2="1">
+      <stop stop-color="#da79a1"/>
+      <stop offset="1" stop-color="#453d89"/>
+    </linearGradient>
+    <linearGradient id="shade">
+      <stop stop-color="#10142f"/>
+      <stop offset=".42" stop-color="#19183c" stop-opacity=".9"/>
+      <stop offset=".77" stop-color="#241745" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#ffedaa"/>
+      <stop offset="1" stop-color="#ff996a" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame"><rect width="1200" height="360" rx="26"/></clipPath>
+    <path id="star" d="M0-7 1.6-1.6 7 0 1.6 1.6 0 7-1.6 1.6-7 0-1.6-1.6Z"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#sky)" d="M0 0h1200v360H0z"/>
+    <circle fill="url(#glow)" cx="919" cy="219" r="220"/>
+    <circle fill="#fff2bf" cx="919" cy="219" r="73"/>
+    <g fill="#fff5e2">
+      <use href="#star" x="737" y="85"/><use href="#star" x="1080" y="57"/>
+      <use href="#star" x="853" y="34"/><use href="#star" x="620" y="51"/>
+      <circle cx="983" cy="69" r="2"/><circle cx="810" cy="113" r="1.8"/>
+      <circle cx="688" cy="32" r="1.3"/><circle cx="1150" cy="99" r="1.5"/>
+      <circle cx="756" cy="132" r="1.3"/><circle cx="1036" cy="115" r="1.6"/>
+    </g>
+    <path fill="#ffccbb" opacity=".6" d="M673 167h150l-66-4-26-5-23 6zM950 185h215l-99-5-25-6-32 7zM780 201h106l-49-4z"/>
+    <path fill="#a05b96" d="m0 230 564-90 94 53 73-18 77 44 45 9 56 32H0zM948 260l92-48 42 4 71-50 47 17v77z"/>
+    <path fill="#593c80" d="m0 200 467-69 104 35 34-9 93 62 42-6 112 48H0zM985 260l64-24 34-5 54-35 63-9v73z"/>
+    <path fill="url(#sea)" d="M0 256h1200v104H0z"/>
+    <path fill="#ffcf9f" d="M847 257h145l-53 4 27 3-90 2 28-5zM882 271h75l-24 3 45 3h-97l23-3zM898 284h58l-13 3h-60zM875 295h75l-21 3zM898 311h52l-33 2z"/>
+    <path stroke="#eda0b9" stroke-width="2" d="M735 271h86m-55 17h103m118-18h53m-63 30h99m-290 14h83m72 14h66"/>
+    <path fill="#29244f" d="M0 90 514 180l78 36 55 3 53 26 84 12 36 14H0zM1200 147l-40 41-25 9-28 41-51 14-27 11h171z"/>
+    <path fill="#171932" d="M0 200h466l152 47 32 27 98 14 55 32 98 40H0zM1200 258l-82 33-81 20-38 30-95 19h296z"/>
+    <path fill="#201939" d="M984 283h37l-6 6h-23zM1002 280v-36l-16 36zM1005 280v-27l13 27z"/>
+    <path fill="url(#shade)" d="M0 0h1200v360H0z"/>
+    <g font-family="DejaVu Sans, Arial, sans-serif">
+      <path stroke="#ffb798" stroke-width="4" d="M62 90h42"/>
+      <text x="120" y="97" font-size="21" font-weight="bold" letter-spacing="4" fill="#ffb798">@LIFRMN</text>
+      <text x="58" y="190" font-size="60" font-weight="bold" letter-spacing="-2" fill="#fff9f3">Alief Ryanto Rahman</text>
+      <text x="62" y="249" font-size="29" fill="#e1d9fc">Android &amp; Web Developer</text>
+    </g>
+  </g>
+</svg>

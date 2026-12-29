@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="126" viewBox="0 0 520 126">
+  <title>Smart Route — Optimization</title>
+  <rect width="520" height="126" rx="16" fill="#1a2345"/>
+  <circle cx="442" cy="91" r="85" fill="#283a65"/>
+  <circle cx="442" cy="68" r="48" fill="#94dded"/>
+  <path d="M423 92h33a9 9 0 0 0 0-18h-30a9 9 0 0 1 0-18h8" fill="none" stroke="#1a2345" stroke-width="5" stroke-linecap="round"/>
+  <path d="M455 68q-15-15-15-23a15 15 0 0 1 30 0q0 8-15 23" fill="#1a2345"/>
+  <circle cx="455" cy="45" r="6" fill="#94dded"/>
+  <circle cx="422" cy="92" r="7" fill="#1a2345"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold">
+    <text x="27" y="45" font-size="16" letter-spacing="3" fill="#94dded">02 / OPTIMIZATION</text>
+    <text x="25" y="92" font-size="38" fill="#fff9f3">Smart Route</text>
+  </g>
+</svg>

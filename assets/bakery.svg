@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="126" viewBox="0 0 520 126">
+  <title>Kue Tradisional — Web</title>
+  <rect width="520" height="126" rx="16" fill="#31204a"/>
+  <circle cx="442" cy="91" r="85" fill="#50366e"/>
+  <circle cx="442" cy="68" r="48" fill="#d4b6ff"/>
+  <path d="M412 70q-5-15 9-18 0-11 13-12 13-1 19 11 18-2 19 18zM416 75h52l-7 23h-38z" fill="#31204a"/>
+  <path d="M432 80l2 12m8-12v12m10-12-2 12" stroke="#d4b6ff" stroke-width="4" stroke-linecap="round"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold">
+    <text x="27" y="45" font-size="16" letter-spacing="3" fill="#d4b6ff">03 / WEB</text>
+    <text x="25" y="92" font-size="35" fill="#fff9f3">Kue Tradisional</text>
+  </g>
+</svg>

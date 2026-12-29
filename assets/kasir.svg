@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="126" viewBox="0 0 520 126">
+  <title>Kasir Cafe — Android</title>
+  <rect width="520" height="126" rx="16" fill="#2c203e"/>
+  <circle cx="442" cy="91" r="85" fill="#53304b"/>
+  <circle cx="442" cy="68" r="48" fill="#ffb597"/>
+  <path d="M412 55h48v13q0 20-20 20h-8q-20 0-20-20z" fill="#36203b"/>
+  <path d="M456 59h7a10 10 0 0 1 0 20h-8m-43 14h52m-35-46c-8-8 7-9 0-17m14 17c-8-8 7-9 0-17" fill="none" stroke="#36203b" stroke-width="5" stroke-linecap="round"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold">
+    <text x="27" y="45" font-size="16" letter-spacing="3" fill="#ffb597">01 / ANDROID</text>
+    <text x="25" y="92" font-size="38" fill="#fff9f3">Kasir Cafe</text>
+  </g>
+</svg>
