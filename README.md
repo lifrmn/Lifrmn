@@ -1,108 +1,61 @@
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0F766E,100:38BDF8&height=210&section=header&text=Alief%20Ryanto%20Rahman&fontSize=42&fontColor=FFFFFF&animation=fadeIn" alt="Alief Ryanto Rahman" />
-</p>
-
-<h1 align="center">Hi, I'm Alief Ryanto Rahman</h1>
+<h1 align="center">Alief Ryanto Rahman</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=800&color=14B8A6&center=true&vCenter=true&width=780&lines=Informatics+Engineering+Student;Web+and+App+Development+Learner;Building+Modern+Digital+Solutions" alt="Informatics Engineering Student and Web Developer" />
+  <strong>Informatics Engineering Student · Full-Stack Web &amp; Android Development</strong>
 </p>
 
 <p align="center">
-  <a href="https://github.com/lifrmn"><img src="https://img.shields.io/badge/GitHub-lifrmn-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
-  <a href="https://cryptojobslist.com/@terrakion_dev"><img src="https://img.shields.io/badge/CryptoJobsList-terrakion__dev-F7931A?style=for-the-badge" alt="CryptoJobsList profile" /></a>
+  <a href="https://www.linkedin.com/in/alief-ryanto-rahman-9706b3288/">LinkedIn</a> ·
+  <a href="https://kue-tradisional.vercel.app/">Live bakery demo</a> ·
+  <a href="https://github.com/lifrmn/Lif_Portofolio">Portfolio source</a> ·
+  <a href="https://github.com/lifrmn?tab=repositories">All repositories</a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/lifrmn?tab=followers"><img src="https://img.shields.io/github/followers/lifrmn?label=Followers&style=for-the-badge&color=0F766E&logo=github" alt="GitHub followers" /></a>
-  <a href="https://github.com/lifrmn?tab=repositories"><img src="https://img.shields.io/badge/Public%20Repositories-View%20Projects-2563EB?style=for-the-badge&logo=github" alt="View repositories" /></a>
-  <img src="https://komarev.com/ghpvc/?username=lifrmn&label=Profile%20Views&color=14B8A6&style=for-the-badge" alt="Profile views" />
-</p>
+I build web and mobile applications for small businesses and schools. I work across the stack, from Android checkout screens and web dashboards to the APIs and databases behind them.
 
-## About Me
+## Technical focus
 
-<img align="right" width="260" src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" alt="Developer coding animation" />
+| Area | Technologies | What I build |
+| --- | --- | --- |
+| Mobile | Kotlin, Jetpack Compose, React Native | Offline checkout and NFC card scanning |
+| Web | TypeScript, React, Next.js, Tailwind CSS | Sales dashboards, storefronts, and grading tools |
+| Backend & data | Go, Python, Flask, PostgreSQL, SQLite, Prisma | Transaction APIs, delivery planners, and reporting tools |
 
-I am a third-year undergraduate student in Informatics Engineering. I develop my skills through academic, personal, and organizational projects, with an interest in building useful and interactive digital products.
+## Selected projects
 
-- Learning web and application development
-- Exploring front-end and back-end integration
-- Interested in UI development, full-stack projects, and problem solving
+### [Smart Route](https://github.com/lifrmn/Smaer-ruote) · Delivery planning
 
-<br clear="right" />
+I used the knapsack algorithm to select packages within a vehicle's load limit. The planner then compares three ways to order stops using road distances from Geoapify: greedy search, dynamic programming, and backtracking.
 
-## Developer Profile
+**How I check the results:** On small examples, the tests compare the exact algorithms against every possible route. API tests also verify that the planner returns an error rather than an invented route when the map service is unavailable.
 
-| Detail | Information |
-| --- | --- |
-| Name | Alief Ryanto Rahman |
-| Role | Informatics Engineering Student |
-| Focus | Web Development, Application Development, Digital Technology |
-| Interests | UI Development, Full-Stack Projects, Digital Product Building |
+[Route planner](https://github.com/lifrmn/Smaer-ruote/blob/main/smart_route/planning.py) · [Algorithm tests](https://github.com/lifrmn/Smaer-ruote/blob/main/tests/test_planning.py) · [API tests](https://github.com/lifrmn/Smaer-ruote/blob/main/tests/test_api.py)
 
-```js
-const alief = {
-  name: "Alief Ryanto Rahman",
-  username: "lifrmn",
-  role: "Informatics Engineering Student",
-  focus: ["Web Development", "Application Development", "Digital Product Learning"],
-  skills: ["HTML", "CSS", "JavaScript", "TypeScript", "Python", "Java", "Kotlin", "C#", "C++", "React", "MySQL", "MongoDB"],
-  tools: ["Visual Studio Code", "Git", "GitHub", "Docker", "Figma", "Canva"]
-};
-```
+### [Kasir Cafe](https://github.com/lifrmn/Kasir-Cafe) · Offline-first point of sale
 
-## Tech Stack
+The Android checkout queues sales locally when the network is unavailable. Refreshing the transaction list retries pending sales before fetching the latest records from the Go API. Managers can track daily sales in a React dashboard.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,java,kotlin,cs,cpp,react,mysql,mongodb,docker,git,github,vscode,figma" alt="HTML, CSS, JavaScript, TypeScript, Python, Java, Kotlin, C#, C++, React, MySQL, MongoDB, Docker, Git, GitHub, VS Code, and Figma" />
-</p>
+[Offline queue](https://github.com/lifrmn/Kasir-Cafe/blob/main/android/app/src/main/java/com/kasircafe/pos/data/repository/impl/TransactionRepositoryImpl.kt) · [Transaction service](https://github.com/lifrmn/Kasir-Cafe/blob/main/backend/internal/service/transaction_service.go) · [Sales dashboard](https://github.com/lifrmn/Kasir-Cafe/blob/main/dashboard/src/pages/DashboardPage.tsx)
 
-| Area | Technologies |
-| --- | --- |
-| Programming Languages | JavaScript, TypeScript, Python, Java, Kotlin, C#, C++ |
-| Web Development | HTML, CSS, React |
-| Database | MySQL, MongoDB |
-| Tools | Visual Studio Code, Git, GitHub, Docker, Figma, Canva |
+### [NF](https://github.com/lifrmn/NF) · NFC payment prototype
 
-## Featured Projects
+I separated card scanning from payment processing in two React Native hooks. The payment flow checks the card's status before submitting a transfer request to the backend.
 
-| Project | Description |
-| --- | --- |
-| [UMKM-Kue-Tradisional](https://github.com/lifrmn/UMKM-Kue-Tradisional) | A web project for a traditional cake business and digital product information. |
-| [Website-Kucing-Polewali-Mandar](https://github.com/lifrmn/Website-Kucing-Polewali-Mandar) | A website about cats and local content in Polewali Mandar. |
-| [KICAU-MANIA](https://github.com/lifrmn/KICAU-MANIA-) | A Python project related to bird community features and hobby activities. |
-| [Terrakion-topup](https://github.com/lifrmn/Terrakion-topup) | A digital top-up project for transaction services and web-based system development. |
+[Card scanning](https://github.com/lifrmn/NF/blob/main/src/hooks/useNFCScanner.ts) · [Payment flow](https://github.com/lifrmn/NF/blob/main/src/hooks/usePayment.ts)
 
-## Interpersonal Skills
+### [Sistem Penilaian Sekolah Dasar](https://github.com/lifrmn/Sistem-Penilaian-Sekolah-Dasar-main) · Student assessment
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Teamwork-0F766E?style=for-the-badge" alt="Teamwork" />
-  <img src="https://img.shields.io/badge/Multitasking-2563EB?style=for-the-badge" alt="Multitasking" />
-  <img src="https://img.shields.io/badge/Communication-7C3AED?style=for-the-badge" alt="Communication" />
-  <img src="https://img.shields.io/badge/Adaptability-F59E0B?style=for-the-badge" alt="Adaptability" />
-</p>
+Primary school teachers can manage grades by subject and semester under Indonesia's Kurikulum Merdeka curriculum. A single Excel export combines a summary with individual worksheets for each subject.
 
-## GitHub Analytics
+[ExcelJS report generator](https://github.com/lifrmn/Sistem-Penilaian-Sekolah-Dasar-main/blob/main/src/app/%28backend%29/api/dashboard/export-excel/route.ts)
 
-<p align="center">
-  <img width="62%" src="https://streak-stats.demolab.com?user=lifrmn&hide_border=true&theme=tokyonight" alt="GitHub contribution streak" />
-</p>
+### [UMKM Kue Tradisional](https://github.com/lifrmn/UMKM-Kue-Tradisional) · Online bakery storefront
 
-<p align="center">
-  <img width="92%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lifrmn&theme=tokyonight" alt="GitHub contribution summary" />
-</p>
+Customers can order traditional cakes, upload proof of payment, and schedule pickup. Sellers manage the menu and incoming orders from a single dashboard.
 
-## Learning Roadmap
+[Try the storefront](https://kue-tradisional.vercel.app/) · [Order processing](https://github.com/lifrmn/UMKM-Kue-Tradisional/blob/main/app/api/orders/route.ts)
 
-1. HTML, CSS, and JavaScript
-2. React, API integration, and deployment
-3. Python, backend logic, and automation
-4. Projects, portfolio development, and career preparation
+## Other work
 
-## Connect
-
-Find my work on [GitHub](https://github.com/lifrmn) or connect through [CryptoJobsList](https://cryptojobslist.com/@terrakion_dev).
-
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0F766E,100:38BDF8&height=120&section=footer" alt="Footer decoration" />
-</p>
+- **Private projects:** I’ve worked on attendance reporting and booking systems that check for overlapping reservations.
+- **Computer vision:** [KICAU-MANIA](https://github.com/lifrmn/KICAU-MANIA-) uses OpenCV and MediaPipe to play a video when a fingertip touches the nose.
