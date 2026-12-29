@@ -3,12 +3,33 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/alief-ryanto-rahman-9706b3288/"><strong>LinkedIn</strong></a>
   &nbsp; · &nbsp;
-  <a href="https://kue-tradisional.vercel.app/"><strong>Live storefront</strong></a>
+  <a href="#live-websites"><strong>Live websites</strong></a>
   &nbsp; · &nbsp;
   <a href="https://github.com/lifrmn/Lif_Portofolio"><strong>Portfolio source</strong></a>
 </p>
 
-I'm Alief, an **Informatics Engineering student** building apps for small businesses and schools. I work on both sides of the screen, from the checkout a cashier taps to the API that records each sale.
+I'm Alief, an **Informatics Engineering undergraduate at Universitas Muhammadiyah Makassar**, based in Makassar, South Sulawesi, Indonesia. I build web and Android apps for local businesses and schools.
+
+My interest in financial software grew alongside my experience in financial administration. I enjoy working on both sides of a transaction, from the checkout a cashier taps to the API that records each sale.
+
+**Open to opportunities** in web and mobile development. [Let's connect on LinkedIn](https://www.linkedin.com/in/alief-ryanto-rahman-9706b3288/).
+
+## Live websites
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://cikalpetcare.biz.id/"><img src="https://raw.githubusercontent.com/lifrmn/Lif_Portofolio/main/assets/images/projects/cikal-pet-care-live.png" width="100%" alt="Cikal Pet Care Polman website preview" /></a>
+      <p><strong><a href="https://cikalpetcare.biz.id/">Cikal Pet Care Polman ↗</a></strong></p>
+      Pet owners in Polewali Mandar can book boarding and other services online. Staff manage reservations in an admin dashboard.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://terrakionstore.my.id/index.php?page=catalog&amp;category=aplikasi-premium"><img src="https://raw.githubusercontent.com/lifrmn/Lif_Portofolio/main/assets/images/projects/terrakion-store-live.png" width="100%" alt="Terrakion Store digital catalog preview" /></a>
+      <p><strong><a href="https://terrakionstore.my.id/index.php?page=catalog&amp;category=aplikasi-premium">Terrakion Store ↗</a></strong></p>
+      A digital storefront where customers can browse premium applications, compare packages, and place orders.
+    </td>
+  </tr>
+</table>
 
 ## Selected work
 
@@ -45,9 +66,40 @@ I'm Alief, an **Informatics Engineering student** building apps for small busine
 
 ## More projects
 
+- **Local employment** · **Sulbar Kerja** is a job board for Polewali Mandar where applicants can save openings and track applications.
 - **Education** · [Sistem Penilaian Sekolah Dasar](https://github.com/lifrmn/Sistem-Penilaian-Sekolah-Dasar-main) turns classroom grades into Excel reports with a worksheet for each subject.
 - **Computer vision** · [KICAU-MANIA](https://github.com/lifrmn/KICAU-MANIA-) uses a webcam to play a GIF and audio when you touch your nose.
 
 <p align="center">
   <a href="https://github.com/lifrmn?tab=repositories"><strong>Explore all repositories →</strong></a>
 </p>
+
+## Experience & education
+
+| When | Role | Work |
+| --- | --- | --- |
+| Sep 2026 | **Full-Stack Developer** · Cikal Pet Care Polman | Built the booking API, customer and pet data validation, and the reservation dashboard. |
+| Jul – Oct 2025 | **Finance Intern** · South Sulawesi Provincial Department of Industry and Trade | Checked financial records, prepared supporting documents, and maintained spreadsheets and archives. |
+| Aug 2023 | **Committee Member** · Darul Arqam Foundation | Maintained participant records and documented the event schedule. |
+| Aug 2022 – Present | **Informatics Engineering** · Universitas Muhammadiyah Makassar | GPA: **3.69 / 4.00**. Studied web development with Google Developer Student Clubs and data science with Komdigi. |
+
+<details>
+  <summary><strong>Skills, training &amp; awards</strong></summary>
+
+### Toolkit
+
+- **Web & mobile:** HTML, CSS, JavaScript, TypeScript, React, Next.js, Kotlin, Java, React Native
+- **Backend & data:** PHP, Go, Python, PostgreSQL, MySQL, MongoDB, SQLite
+- **Design & collaboration:** Git, GitHub, VS Code, Figma, Canva, Microsoft Excel, Word, and PowerPoint
+
+### Training
+
+- **IBM SkillsBuild · 2026** — Getting Started with Data and Classifying Data Using IBM Granite.
+- **Cisco Networking Academy · 2023–2025** — NDG Linux Unhatched and the Junior Cybersecurity Analyst Career Path.
+- **Universitas Muhammadiyah Makassar · 2023–2025** — Algorithm analysis, networking, cloud computing, web APIs, and mobile development.
+
+### Awards
+
+In the 2022 university-level competitions, I earned gold in History at FSN and silver in History at KSNP, plus bronze medals in Indonesian and English at both events.
+
+</details>
